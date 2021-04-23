@@ -1,9 +1,9 @@
 # Menu My Espectrum
 
 ### _Apresentação_
-* [Home]
-* [Sobre o Projeto] 
-* [Rodando o My Espectrum]
+* 🧩 [Home]
+* 🧩 [Sobre o Projeto] 
+* 🧩 [Rodando o My Espectrum]
 
 [Home]: https://github.com/biaduque/myEspectrum/wiki
 [Sobre o Projeto]: https://github.com/biaduque/myEspectrum/wiki/Sobre-o-My-Spectrum-%F0%9F%A7%A9
