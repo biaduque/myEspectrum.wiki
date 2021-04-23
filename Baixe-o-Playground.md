@@ -1,5 +1,5 @@
 <p align="center">
-  <img width = 600 height = 300 src="https://github.com/biaduque/myEspectrum/blob/main/Scenes/Identidade%20visual/capa%20figma.png">
+  <img width = 1000 height = 400 src="https://github.com/biaduque/myEspectrum/blob/main/Scenes/Identidade%20visual/capa%20figma.png">
 </p>
 
 
