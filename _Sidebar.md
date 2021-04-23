@@ -3,6 +3,7 @@
 ### _Apresentação_
 * 🧩 [Home]
 * 🧩 [Sobre o Projeto] 
+* 🧩 [Baixe o Playground] 
 * 🧩 [Rodando o My Espectrum]
 * 🧩 [Feedback]
 
