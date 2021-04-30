@@ -4,7 +4,7 @@
 
 * Baixe a versão 2.1: [clique aqui!](https://github.com/biaduque/myEspectrum/blob/main/My%20Espectrum%202%201.zip)
 * Baixe a versão 2: [clique aqui!](https://github.com/biaduque/myEspectrum/blob/main/My%20Espectrum%202.zip)
-* Baixe a versão 1: [clique aqui!](https://github.com/biaduque/myEspectrum/blob/main/My%20Espectrum%202.zip)
+* Baixe a versão 1: [clique aqui!](https://github.com/biaduque/myEspectrum/blob/main/My%20Espectrum%201.zip)
 
 
 
